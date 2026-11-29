@@ -19,7 +19,7 @@
             "open_issues": 7,
             "owner": "goodfeli",
             "repo": "adversarial",
-            "stars": 4092,
+            "stars": 4091,
             "topics": []
           },
           "first_seen": "2026-08-28T13:38:14.127Z"
@@ -370,7 +370,7 @@
                 "open_issues": 153,
                 "owner": "XingangPan",
                 "repo": "DragGAN",
-                "stars": 35833,
+                "stars": 35831,
                 "topics": [
                   "artificial-intelligence",
                   "generative-adversarial-network",
@@ -424,7 +424,7 @@
                 "open_issues": 11,
                 "owner": "eladrich",
                 "repo": "pixel2style2pixel",
-                "stars": 3353,
+                "stars": 3352,
                 "topics": [
                   "cvpr2021",
                   "generative-adversarial-network",
@@ -624,7 +624,7 @@
                 "open_issues": 138,
                 "owner": "NVlabs",
                 "repo": "Sana",
-                "stars": 9916,
+                "stars": 9918,
                 "topics": [
                   "diffusion",
                   "dit",
@@ -694,7 +694,7 @@
                 "open_issues": 3,
                 "owner": "zck119",
                 "repo": "3dgan-release",
-                "stars": 827,
+                "stars": 828,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -957,7 +957,7 @@
                 "open_issues": 372,
                 "owner": "Rudrabha",
                 "repo": "Wav2Lip",
-                "stars": 13292,
+                "stars": 13294,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -1020,7 +1020,7 @@
                 "open_issues": 93,
                 "owner": "phillipi",
                 "repo": "pix2pix",
-                "stars": 10663,
+                "stars": 10662,
                 "topics": [
                   "computer-graphics",
                   "computer-vision",
@@ -1052,7 +1052,7 @@
                 "open_issues": 59,
                 "owner": "junyanz",
                 "repo": "CycleGAN",
-                "stars": 12883,
+                "stars": 12882,
                 "topics": [
                   "computer-graphics",
                   "computer-vision",
@@ -1138,7 +1138,7 @@
                 "open_issues": 115,
                 "owner": "clovaai",
                 "repo": "stargan-v2",
-                "stars": 3618,
+                "stars": 3617,
                 "topics": [
                   "cvpr2020",
                   "generative-models",
@@ -1350,7 +1350,7 @@
                 "open_issues": 132,
                 "owner": "advimman",
                 "repo": "lama",
-                "stars": 10422,
+                "stars": 10424,
                 "topics": [
                   "cnn",
                   "colab",
@@ -1537,7 +1537,7 @@
                 "open_issues": 650,
                 "owner": "xinntao",
                 "repo": "Real-ESRGAN",
-                "stars": 37713,
+                "stars": 37736,
                 "topics": [
                   "amine",
                   "denoise",
@@ -2170,7 +2170,7 @@
                 "open_issues": 405,
                 "owner": "TencentARC",
                 "repo": "GFPGAN",
-                "stars": 37737,
+                "stars": 37735,
                 "topics": [
                   "deep-learning",
                   "face-restoration",
@@ -2199,7 +2199,7 @@
                 "open_issues": 1,
                 "owner": "jantic",
                 "repo": "DeOldify",
-                "stars": 18442,
+                "stars": 18441,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -2227,7 +2227,7 @@
                 "open_issues": 589,
                 "owner": "junyanz",
                 "repo": "pytorch-CycleGAN-and-pix2pix",
-                "stars": 25284,
+                "stars": 25283,
                 "topics": [
                   "computer-graphics",
                   "computer-vision",
@@ -2260,7 +2260,7 @@
                 "open_issues": 12,
                 "owner": "NVlabs",
                 "repo": "stylegan",
-                "stars": 14411,
+                "stars": 14410,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -2281,7 +2281,7 @@
                 "open_issues": 100,
                 "owner": "NVlabs",
                 "repo": "SPADE",
-                "stars": 7721,
+                "stars": 7720,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -2560,7 +2560,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T09:39:35.405Z",
+    "last_updated": "2026-11-29T09:41:51.759Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome GAN applications and demo",
