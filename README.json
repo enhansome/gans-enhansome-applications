@@ -162,7 +162,7 @@
                 "open_issues": 58,
                 "owner": "kaonashi-tyc",
                 "repo": "zi2zi",
-                "stars": 2756,
+                "stars": 2758,
                 "topics": [
                   "chinese-characters",
                   "deep-learning",
@@ -248,7 +248,7 @@
                 "open_issues": 52,
                 "owner": "TachibanaYoshino",
                 "repo": "AnimeGANv2",
-                "stars": 5373,
+                "stars": 5374,
                 "topics": [
                   "animegan",
                   "animeganv2",
@@ -370,7 +370,7 @@
                 "open_issues": 153,
                 "owner": "XingangPan",
                 "repo": "DragGAN",
-                "stars": 35831,
+                "stars": 35832,
                 "topics": [
                   "artificial-intelligence",
                   "generative-adversarial-network",
@@ -403,7 +403,7 @@
                 "open_issues": 64,
                 "owner": "orpatashnik",
                 "repo": "StyleCLIP",
-                "stars": 4116,
+                "stars": 4117,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -507,7 +507,7 @@
                 "open_issues": 47,
                 "owner": "paarthneekhara",
                 "repo": "text-to-image",
-                "stars": 2163,
+                "stars": 2162,
                 "topics": [
                   "deep-learning",
                   "generative-adversarial-network",
@@ -620,11 +620,11 @@
                 "id": 871368615,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T14:24:24Z",
-                "open_issues": 138,
+                "last_commit": "2026-11-30T08:05:19Z",
+                "open_issues": 136,
                 "owner": "NVlabs",
                 "repo": "Sana",
-                "stars": 9918,
+                "stars": 9923,
                 "topics": [
                   "diffusion",
                   "dit",
@@ -957,7 +957,7 @@
                 "open_issues": 372,
                 "owner": "Rudrabha",
                 "repo": "Wav2Lip",
-                "stars": 13294,
+                "stars": 13297,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -985,7 +985,7 @@
                 "open_issues": 0,
                 "owner": "shadow2496",
                 "repo": "VITON-HD",
-                "stars": 1173,
+                "stars": 1174,
                 "topics": [
                   "clothing-agnostic-representation",
                   "deep-learning",
@@ -1052,7 +1052,7 @@
                 "open_issues": 59,
                 "owner": "junyanz",
                 "repo": "CycleGAN",
-                "stars": 12882,
+                "stars": 12881,
                 "topics": [
                   "computer-graphics",
                   "computer-vision",
@@ -1238,7 +1238,7 @@
                 "open_issues": 34,
                 "owner": "luanfujun",
                 "repo": "deep-photo-styletransfer",
-                "stars": 9978,
+                "stars": 9977,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -1350,7 +1350,7 @@
                 "open_issues": 132,
                 "owner": "advimman",
                 "repo": "lama",
-                "stars": 10424,
+                "stars": 10427,
                 "topics": [
                   "cnn",
                   "colab",
@@ -1435,7 +1435,7 @@
                 "open_issues": 5,
                 "owner": "david-gpu",
                 "repo": "srez",
-                "stars": 5260,
+                "stars": 5259,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -1537,7 +1537,7 @@
                 "open_issues": 650,
                 "owner": "xinntao",
                 "repo": "Real-ESRGAN",
-                "stars": 37736,
+                "stars": 37781,
                 "topics": [
                   "amine",
                   "denoise",
@@ -1650,7 +1650,7 @@
                 "open_issues": 25,
                 "owner": "NVlabs",
                 "repo": "stylegan2",
-                "stars": 11186,
+                "stars": 11184,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -2170,7 +2170,7 @@
                 "open_issues": 405,
                 "owner": "TencentARC",
                 "repo": "GFPGAN",
-                "stars": 37735,
+                "stars": 37734,
                 "topics": [
                   "deep-learning",
                   "face-restoration",
@@ -2199,7 +2199,7 @@
                 "open_issues": 1,
                 "owner": "jantic",
                 "repo": "DeOldify",
-                "stars": 18441,
+                "stars": 18443,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -2227,7 +2227,7 @@
                 "open_issues": 589,
                 "owner": "junyanz",
                 "repo": "pytorch-CycleGAN-and-pix2pix",
-                "stars": 25283,
+                "stars": 25285,
                 "topics": [
                   "computer-graphics",
                   "computer-vision",
@@ -2260,7 +2260,7 @@
                 "open_issues": 12,
                 "owner": "NVlabs",
                 "repo": "stylegan",
-                "stars": 14410,
+                "stars": 14409,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -2444,7 +2444,7 @@
             "open_issues": 30,
             "owner": "wiseodd",
             "repo": "generative-models",
-            "stars": 7489,
+            "stars": 7490,
             "topics": [
               "gan",
               "generative-model",
@@ -2502,7 +2502,7 @@
             "open_issues": 143,
             "owner": "eriklindernoren",
             "repo": "PyTorch-GAN",
-            "stars": 17454,
+            "stars": 17455,
             "topics": []
           },
           "first_seen": "2026-08-28T13:38:14.127Z"
@@ -2523,7 +2523,7 @@
             "open_issues": 147,
             "owner": "eriklindernoren",
             "repo": "Keras-GAN",
-            "stars": 9202,
+            "stars": 9203,
             "topics": [
               "deep-learning",
               "gan",
@@ -2560,7 +2560,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T09:41:51.759Z",
+    "last_updated": "2026-11-30T10:52:16.406Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome GAN applications and demo",
@@ -2572,7 +2572,7 @@
       "open_issues": 20,
       "owner": "nashory",
       "repo": "gans-awesome-applications",
-      "stars": 5106,
+      "stars": 5107,
       "topics": [
         "applications",
         "curated-list",
