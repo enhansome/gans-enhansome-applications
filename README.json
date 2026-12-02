@@ -248,7 +248,7 @@
                 "open_issues": 52,
                 "owner": "TachibanaYoshino",
                 "repo": "AnimeGANv2",
-                "stars": 5374,
+                "stars": 5377,
                 "topics": [
                   "animegan",
                   "animeganv2",
@@ -603,7 +603,7 @@
                 "open_issues": 43,
                 "owner": "tianweiy",
                 "repo": "DMD2",
-                "stars": 1483,
+                "stars": 1484,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -624,7 +624,7 @@
                 "open_issues": 137,
                 "owner": "NVlabs",
                 "repo": "Sana",
-                "stars": 9944,
+                "stars": 9953,
                 "topics": [
                   "diffusion",
                   "dit",
@@ -957,7 +957,7 @@
                 "open_issues": 371,
                 "owner": "Rudrabha",
                 "repo": "Wav2Lip",
-                "stars": 13300,
+                "stars": 13301,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -1052,7 +1052,7 @@
                 "open_issues": 59,
                 "owner": "junyanz",
                 "repo": "CycleGAN",
-                "stars": 12882,
+                "stars": 12881,
                 "topics": [
                   "computer-graphics",
                   "computer-vision",
@@ -1111,7 +1111,7 @@
                 "open_issues": 67,
                 "owner": "yunjey",
                 "repo": "stargan",
-                "stars": 5297,
+                "stars": 5296,
                 "topics": [
                   "cvpr2018",
                   "generative-models",
@@ -1138,7 +1138,7 @@
                 "open_issues": 115,
                 "owner": "clovaai",
                 "repo": "stargan-v2",
-                "stars": 3617,
+                "stars": 3616,
                 "topics": [
                   "cvpr2020",
                   "generative-models",
@@ -1350,7 +1350,7 @@
                 "open_issues": 133,
                 "owner": "advimman",
                 "repo": "lama",
-                "stars": 10429,
+                "stars": 10431,
                 "topics": [
                   "cnn",
                   "colab",
@@ -1537,7 +1537,7 @@
                 "open_issues": 650,
                 "owner": "xinntao",
                 "repo": "Real-ESRGAN",
-                "stars": 37823,
+                "stars": 37858,
                 "topics": [
                   "amine",
                   "denoise",
@@ -1650,7 +1650,7 @@
                 "open_issues": 25,
                 "owner": "NVlabs",
                 "repo": "stylegan2",
-                "stars": 11183,
+                "stars": 11182,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -1671,7 +1671,7 @@
                 "open_issues": 191,
                 "owner": "NVlabs",
                 "repo": "stylegan3",
-                "stars": 6940,
+                "stars": 6941,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -1789,7 +1789,7 @@
                 "open_issues": 52,
                 "owner": "chrisdonahue",
                 "repo": "wavegan",
-                "stars": 1385,
+                "stars": 1384,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -1810,7 +1810,7 @@
                 "open_issues": 111,
                 "owner": "jik876",
                 "repo": "hifi-gan",
-                "stars": 2382,
+                "stars": 2380,
                 "topics": [
                   "deep-learning",
                   "gan",
@@ -1868,7 +1868,7 @@
                 "open_issues": 48,
                 "owner": "gemelo-ai",
                 "repo": "vocos",
-                "stars": 1169,
+                "stars": 1168,
                 "topics": [
                   "vocoder",
                   "vocos"
@@ -2170,7 +2170,7 @@
                 "open_issues": 405,
                 "owner": "TencentARC",
                 "repo": "GFPGAN",
-                "stars": 37736,
+                "stars": 37733,
                 "topics": [
                   "deep-learning",
                   "face-restoration",
@@ -2227,7 +2227,7 @@
                 "open_issues": 589,
                 "owner": "junyanz",
                 "repo": "pytorch-CycleGAN-and-pix2pix",
-                "stars": 25285,
+                "stars": 25284,
                 "topics": [
                   "computer-graphics",
                   "computer-vision",
@@ -2260,7 +2260,7 @@
                 "open_issues": 12,
                 "owner": "NVlabs",
                 "repo": "stylegan",
-                "stars": 14408,
+                "stars": 14409,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:38:14.127Z"
@@ -2523,7 +2523,7 @@
             "open_issues": 147,
             "owner": "eriklindernoren",
             "repo": "Keras-GAN",
-            "stars": 9205,
+            "stars": 9204,
             "topics": [
               "deep-learning",
               "gan",
@@ -2560,7 +2560,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T18:23:55.923Z",
+    "last_updated": "2026-12-02T23:39:01.658Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome GAN applications and demo",
@@ -2572,7 +2572,7 @@
       "open_issues": 20,
       "owner": "nashory",
       "repo": "gans-awesome-applications",
-      "stars": 5107,
+      "stars": 5105,
       "topics": [
         "applications",
         "curated-list",
